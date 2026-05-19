@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LMFill Options</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; max-width: 600px; }
+    textarea { width: 100%; height: 150px; margin-bottom: 10px; }
+    button { padding: 8px 16px; cursor: pointer; }
+    #status { margin-top: 10px; color: green; display: none; }
+  </style>
+</head>
+<body>
+  <h1>LMFill Settings</h1>
+  <p>Enter your personal information and any specific instructions for the form filler below.</p>
+  <textarea id="systemPrompt" placeholder="e.g., My name is Emil, I live at 123 Street..."></textarea>
+  <br>
+  <button id="saveBtn">Save Settings</button>
+  <div id="status">Settings saved!</div>
+  <script src="options.js"></script>
+</body>
+</html>
